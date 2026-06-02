@@ -1,0 +1,5 @@
+inspect-ai
+openai
+anthropic
+# OpenRouter works through the openai-compatible provider in Inspect (openrouter/<model>).
+# For local models, install Ollama separately (https://ollama.com) — no pip package needed.
